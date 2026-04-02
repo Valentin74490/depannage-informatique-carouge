@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="fr">
   <head>
-    <title><%= content_for(:title) || "Depannage Informatique Carouge" %></title>
+    <title><%= content_for(:title) || "Dépannage Informatique Carouge" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="<%= content_for(:description) || 'Depannage informatique a Carouge, Geneve. Intervention rapide pour particuliers et PME. Tel: 079 833 33 33' %>">
+    <meta name="description" content="<%= content_for(:description) || 'Dépannage informatique à Carouge, Genève. Intervention rapide pour particuliers et PME. Tél: 079 833 33 33' %>">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
     <%= csrf_meta_tags %>
@@ -26,7 +26,7 @@
         <div class="flex justify-between items-center py-4">
           <div class="flex items-center space-x-4">
             <%= link_to root_path, class: "text-xl font-bold hover:text-blue-200 transition" do %>
-              Depannage Informatique Carouge
+              Dépannage Informatique Carouge
             <% end %>
           </div>
           <div class="hidden md:flex items-center space-x-6">
@@ -55,13 +55,13 @@
               <%= link_to "Accueil", root_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(root_path) ? 'bg-blue-700' : ''}" %>
             </li>
             <li>
-              <%= link_to "Depannage a domicile", depannage_domicile_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(depannage_domicile_path) ? 'bg-blue-700' : ''}" %>
+              <%= link_to "Dépannage à domicile", depannage_domicile_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(depannage_domicile_path) ? 'bg-blue-700' : ''}" %>
             </li>
             <li>
-              <%= link_to "Depannage a distance", depannage_distance_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(depannage_distance_path) ? 'bg-blue-700' : ''}" %>
+              <%= link_to "Dépannage à distance", depannage_distance_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(depannage_distance_path) ? 'bg-blue-700' : ''}" %>
             </li>
             <li>
-              <%= link_to "Reparation PC & Mac", reparation_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(reparation_path) ? 'bg-blue-700' : ''}" %>
+              <%= link_to "Réparation PC & Mac", reparation_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(reparation_path) ? 'bg-blue-700' : ''}" %>
             </li>
             <li>
               <%= link_to "Support PME", support_pme_path, class: "px-4 py-2 rounded-lg hover:bg-blue-800 transition #{current_page?(support_pme_path) ? 'bg-blue-700' : ''}" %>
@@ -74,9 +74,9 @@
       <nav id="mobile-menu" class="md:hidden hidden border-t border-blue-800">
         <ul class="px-4 py-2 space-y-1">
           <li><%= link_to "Accueil", root_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
-          <li><%= link_to "Depannage a domicile", depannage_domicile_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
-          <li><%= link_to "Depannage a distance", depannage_distance_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
-          <li><%= link_to "Reparation PC & Mac", reparation_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
+          <li><%= link_to "Dépannage à domicile", depannage_domicile_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
+          <li><%= link_to "Dépannage à distance", depannage_distance_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
+          <li><%= link_to "Réparation PC & Mac", reparation_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
           <li><%= link_to "Support PME", support_pme_path, class: "block px-4 py-2 rounded-lg hover:bg-blue-800" %></li>
           <li class="pt-2 border-t border-blue-800">
             <a href="tel:+41798333333" class="block px-4 py-2 rounded-lg hover:bg-blue-800">079 833 33 33</a>
@@ -95,35 +95,35 @@
       <div class="container mx-auto px-4 py-12">
         <div class="grid md:grid-cols-3 gap-8">
           <div>
-            <h3 class="text-xl font-bold mb-4">Depannage Informatique Carouge</h3>
-            <p class="text-gray-400 mb-4">Votre partenaire informatique a Carouge, Geneve.</p>
+            <h3 class="text-xl font-bold mb-4">Dépannage Informatique Carouge</h3>
+            <p class="text-gray-400 mb-4">Votre partenaire informatique à Carouge, Genève.</p>
             <p class="text-gray-400">
-              <strong>Telephone :</strong> <a href="tel:+41798333333" class="hover:text-white">+41 79 833 33 33</a>
+              <strong>Téléphone :</strong> <a href="tel:+41798333333" class="hover:text-white">+41 79 833 33 33</a>
             </p>
             <p class="text-gray-400">
-              <strong>Adresse :</strong> Rue Marie-Therese Maurette 5, 1208 Geneve
+              <strong>Adresse :</strong> Rue Marie-Thérèse Maurette 5, 1208 Genève
             </p>
           </div>
           <div>
             <h3 class="text-xl font-bold mb-4">Nos services</h3>
             <ul class="space-y-2 text-gray-400">
-              <li><%= link_to "Depannage a domicile", depannage_domicile_path, class: "hover:text-white transition" %></li>
-              <li><%= link_to "Depannage a distance", depannage_distance_path, class: "hover:text-white transition" %></li>
-              <li><%= link_to "Reparation PC & Mac", reparation_path, class: "hover:text-white transition" %></li>
+              <li><%= link_to "Dépannage à domicile", depannage_domicile_path, class: "hover:text-white transition" %></li>
+              <li><%= link_to "Dépannage à distance", depannage_distance_path, class: "hover:text-white transition" %></li>
+              <li><%= link_to "Réparation PC & Mac", reparation_path, class: "hover:text-white transition" %></li>
               <li><%= link_to "Support PME", support_pme_path, class: "hover:text-white transition" %></li>
             </ul>
           </div>
           <div>
             <h3 class="text-xl font-bold mb-4">Liens utiles</h3>
             <ul class="space-y-2 text-gray-400">
-              <li><a href="https://www.bakom.admin.ch/bakom/fr/page-daccueil.html" target="_blank" rel="noopener" class="hover:text-white transition">Office federal de la communication</a></li>
-              <li><%= link_to "Mentions legales", mentions_legales_path, class: "hover:text-white transition" %></li>
-              <li><%= link_to "Politique de confidentialite", politique_confidentialite_path, class: "hover:text-white transition" %></li>
+              <li><a href="https://www.bakom.admin.ch/bakom/fr/page-daccueil.html" target="_blank" rel="noopener" class="hover:text-white transition">Office fédéral de la communication</a></li>
+              <li><%= link_to "Mentions légales", mentions_legales_path, class: "hover:text-white transition" %></li>
+              <li><%= link_to "Politique de confidentialité", politique_confidentialite_path, class: "hover:text-white transition" %></li>
             </ul>
           </div>
         </div>
         <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; 2025 Depannage Informatique Carouge. Tous droits reserves.</p>
+          <p>&copy; 2025 Dépannage Informatique Carouge. Tous droits réservés.</p>
         </div>
       </div>
     </footer>
